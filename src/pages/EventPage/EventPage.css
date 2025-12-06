@@ -1,0 +1,206 @@
+.event-page {
+    min-height: 100vh;
+    background: #f8fafc;
+    padding: 2rem 0;
+}
+
+.back-button {
+    background: #6b7280;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.back-button:hover {
+    background: #4b5563;
+}
+
+.event-header {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.event-header h1 {
+    font-size: 2.5rem;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.event-date {
+    font-size: 1.2rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.event-stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.event-stats .stat {
+    background: #3b82f6;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.fights-list h2 {
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.fight-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #e5e5e5;
+    transition: all 0.3s ease;
+}
+
+.fight-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.fight-card.title-fight {
+    border-left-color: #f59e0b;
+    background: linear-gradient(135deg, #fffbf0, #ffffff);
+}
+
+.title-fight-badge {
+    background: #f59e0b;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.fight-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.fighter-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.fighter-name {
+    font-weight: 700;
+    color: #1f2937;
+    text-decoration: none;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.fighter-name:hover {
+    color: #3b82f6;
+    text-decoration: underline;
+}
+
+.vs {
+    color: #6b7280;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.result {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.result.win {
+    background: #10b981;
+    color: white;
+}
+
+.result.loss {
+    background: #ef4444;
+    color: white;
+}
+
+.fight-details {
+    text-align: center;
+    border-top: 1px solid #e5e5e5;
+    padding-top: 1rem;
+}
+
+.method {
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.round-time {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.event-not-found {
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.event-not-found h2 {
+    margin-bottom: 1rem;
+    color: #374151;
+}
+
+.event-not-found button {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+    .fight-main {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .vs {
+        order: -1;
+    }
+    
+    .fighter-result {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+    }
+}

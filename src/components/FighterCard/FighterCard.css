@@ -1,0 +1,445 @@
+.fighter-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #e5e5e5;
+  position: relative;
+  overflow: hidden;
+}
+
+.fighter-card.champion {
+  border-color: #fbbf24;
+  background: linear-gradient(135deg, #fffbf0, #ffffff);
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+}
+
+.fighter-card.contender {
+  border-left: 4px solid #dc2626;
+}
+
+.fighter-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.fighter-card.expanded {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.fighter-main-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.position-badge {
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-width: 80px;
+  text-align: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  color: white;
+}
+
+.position-badge.champion {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  font-size: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.position-badge.contender {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.fighter-basic-info {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  gap: 1rem;
+}
+
+.fighter-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #dc2626;
+}
+
+.fighter-card.champion .fighter-photo {
+  border-color: #f59e0b;
+}
+
+.fighter-text-info {
+  flex-grow: 1;
+}
+
+.fighter-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #1f2937;
+}
+
+.fighter-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.fighter-record {
+  color: #374151;
+  font-weight: 600;
+  font-size: 1rem;
+  background: #f3f4f6;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+.fighter-nickname {
+  color: #dc2626;
+  font-style: italic;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.fighter-category {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.streak-badge {
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  min-width: 60px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.fighter-details {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e5e5;
+  animation: slideDown 0.3s ease;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.details-header h4 {
+  color: #1f2937;
+  margin: 0;
+}
+
+.close-details {
+  background: #6b7280;
+  color: white;
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease;
+}
+
+.close-details:hover {
+  background: #4b5563;
+}
+
+.details-tabs {
+  display: flex;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 1.5rem;
+  gap: 0.5rem;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.3s ease;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab:hover {
+  color: #374151;
+  background: #f9fafb;
+}
+
+.tab.active {
+  color: #dc2626;
+  border-bottom-color: #dc2626;
+  background: #fef2f2;
+}
+
+.tab-content {
+  min-height: 200px;
+}
+
+.recent-fights h5,
+.career-history h5 {
+  color: #374151;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.fight-item,
+.career-fight-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  border-left: 4px solid #e5e5e5;
+}
+
+.fight-item.win,
+.career-fight-item.win {
+  border-left-color: #10b981;
+}
+
+.fight-item.loss,
+.career-fight-item.loss {
+  border-left-color: #ef4444;
+}
+
+.fight-result,
+.career-result {
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  min-width: 40px;
+  text-align: center;
+}
+
+.fight-result.win,
+.career-result.win {
+  background: #10b981;
+}
+
+.fight-result.loss,
+.career-result.loss {
+  background: #ef4444;
+}
+
+.fight-details,
+.career-fight-details {
+  flex-grow: 1;
+}
+
+.fight-opponent,
+.career-opponent {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+}
+
+.fight-method,
+.career-method {
+  color: #374151;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.fight-event,
+.career-event {
+  color: #6b7280;
+  font-size: 0.8rem;
+}
+
+.career-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f0fdf4;
+  border-radius: 8px;
+  border: 1px solid #bbf7d0;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.stat-value {
+  color: #059669;
+  font-weight: 500;
+}
+
+.stat.next-fight {
+  grid-column: 1 / -1;
+  background: #eff6ff;
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #bfdbfe;
+}
+
+.stat.next-fight .stat-value {
+  color: #1d4ed8;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 6px;
+  border-left: 4px solid #3b82f6;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #374151;
+}
+
+.info-value {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .fighter-main-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .fighter-basic-info {
+    width: 100%;
+  }
+  
+  .streak-badge {
+    align-self: flex-end;
+  }
+  
+  .details-tabs {
+    flex-direction: column;
+  }
+  
+  .tab {
+    border-radius: 6px;
+    border-bottom: none;
+    margin-bottom: 0.25rem;
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .career-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.view-profile-button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.view-profile-button:hover {
+  background: #2563eb;
+}
+
+.details-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.view-profile-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.view-profile-btn:hover {
+  background: #2563eb;
+}
+
+.view-opponent-btn-small {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.6rem;
+  margin-left: 0.3rem;
+  transition: background 0.3s ease;
+}
+
+.view-opponent-btn-small:hover {
+  background: #2563eb;
+}
+
+.career-opponent {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+

@@ -1,0 +1,228 @@
+.edit-ranking-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.edit-ranking-content {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.edit-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e5e5e5;
+  padding-bottom: 1rem;
+}
+
+.edit-header h2 {
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.edit-header p {
+  color: #6b7280;
+}
+
+.edit-fighters-list {
+  space-y: 1rem;
+}
+
+.edit-fighter-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.edit-fighter-item:hover {
+  background: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.fighter-edit-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.edit-fighter-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #dc2626;
+}
+
+.edit-fighter-details h4 {
+  margin: 0;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.nickname {
+  color: #dc2626;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.edit-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.position-control,
+.record-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.position-control label,
+.record-control label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.position-input,
+.record-input {
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  width: 80px;
+  text-align: center;
+}
+
+.record-input {
+  width: 100px;
+}
+
+.position-input:focus,
+.record-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.move-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.move-btn {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background 0.3s ease;
+}
+
+.move-btn:hover:not(:disabled) {
+  background: #4b5563;
+}
+
+.move-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.up-btn:hover:not(:disabled) {
+  background: #10b981;
+}
+
+.down-btn:hover:not(:disabled) {
+  background: #ef4444;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e5e5;
+}
+
+.cancel-btn {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #4b5563;
+}
+
+.save-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #059669;
+}
+
+@media (max-width: 768px) {
+  .edit-ranking-content {
+    padding: 1rem;
+    margin: 1rem;
+  }
+  
+  .edit-fighter-item {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  
+  .edit-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .edit-actions {
+    flex-direction: column;
+  }
+  
+  .cancel-btn,
+  .save-btn {
+    width: 100%;
+  }
+}
